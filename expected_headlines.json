@@ -1,0 +1,16 @@
+{
+ "QC-retained ECG segments": "1587",
+ "HW/TL % difference": "+17.9",
+ "HW/BW % difference": "+36.2",
+ "HW/TL exact permutation p": "0.0048",
+ "SBP % difference": "+17.1",
+ "W5 dHR Hedges g (p)": "-1.75 (0.014)",
+ "W5 dlog HRV Hedges g (p; Holm)": "2.61 (0.005; 0.029)",
+ "Control dHR at W5 (bpm)": "+145.5",
+ "Primary ML W5 BA (p)": "0.79 (0.081)",
+ "Post hoc ML W5 BA (p)": "0.92 (0.029)",
+ "Endpoint HW/TL: ECG W5 R2 / group-only R2": "0.42 / 0.70",
+ "Clock-time effect on HR (bpm/h)": "-31.3",
+ "Exploratory classifiers with p(BA)<0.05": "0/18",
+ "Time-response model: exercise-specific HR at day 40 (bpm)": "-188"
+}
